@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viajes Ozono Tours | Agencia y Envíos Internacionales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <a href="https://wa.me/34662013824?text=Hola,%20vengo%20de%20su%20página%20web%20y%20quiero%20cotizar%20un%20viaje%20✈️" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition z-50 text-3xl">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="#contacto" class="cotizar-flotante fixed right-0 top-1/2 -translate-y-1/2 bg-red-600 text-white font-bold py-3 px-2 rounded-l-lg z-50 hover:bg-red-700 transition shadow-lg flex items-center gap-2">
+        <i class="fas fa-pencil-alt mb-2 rotate-90"></i> Cotizar Ahora
+    </a>
+
+    <nav class="fixed w-full bg-white shadow-md z-40 top-0">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-20">
+            
+<a href="#inicio" class="flex items-center">
+  <img src="logo.png" alt="Ozono Tours Logo" class="h-24 w-auto object-contain">
+</a>            
+            <div class="hidden lg:flex space-x-6 font-semibold text-gray-600">
+                <a href="#destinos" class="hover:text-blue-600">Destinos</a>
+                <a href="#envios" class="hover:text-blue-600">Envíos</a>
+                <a href="#tours" class="hover:text-blue-600">Tours</a>
+                <a href="#nosotros" class="hover:text-blue-600">Nosotros</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/34662013824?text=Hola,%20vengo%20de%20su%20página%20web%20y%20quiero%20cotizar%20un%20viaje%20✈️" target="_blank" class="flex items-center gap-2 bg-[#25D366] text-white px-4 py-2 rounded-full font-bold text-sm md:text-lg hover:bg-green-600 transition shadow-md">
+                    <i class="fab fa-whatsapp text-xl md:text-2xl"></i>
+                    <span class="hidden sm:inline">+34 662013824</span>
+                </a>
+                
+                <button id="btn-menu" class="lg:hidden text-gray-600 text-2xl focus:outline-none ml-2">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="menu-movil" class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full left-0 shadow-lg">
+            <div class="flex flex-col px-4 py-2 font-semibold text-gray-600">
+                <a href="#destinos" class="enlace-movil block py-3 border-b border-gray-100 hover:text-blue-600">Destinos</a>
+                <a href="#envios" class="enlace-movil block py-3 border-b border-gray-100 hover:text-blue-600">Envíos</a>
+                <a href="#tours" class="enlace-movil block py-3 border-b border-gray-100 hover:text-blue-600">Tours</a>
+                <a href="#nosotros" class="enlace-movil block py-3 border-b border-gray-100 hover:text-blue-600">Nosotros</a>
+                <a href="#contacto" class="enlace-movil block py-3 text-blue-600 font-bold">Contáctanos</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative pt-32 pb-40 px-4 text-center min-h-[90vh] flex flex-col justify-center items-center overflow-hidden bg-black">
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 brightness-[0.7] contrast-[1.1]">
+            <source src="GX012575.MP4" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80 z-10"></div>
+        
+        <div class="bg-pattern absolute inset-0 z-10 opacity-10"></div>
+
+        <div class="relative z-20 flex flex-col items-center mt-10 px-4 text-center">
+            <h1 class="text-4xl md:text-7xl font-black text-white mb-6 tracking-tight drop-shadow-[0_10px_10px_rgba(0,0,0,0.5)]">
+                Tu puente seguro <br><span class="text-red-500">hacia el mundo</span>
+            </h1>
+            
+            <p class="text-lg md:text-2xl text-white/90 max-w-3xl mb-12 leading-relaxed drop-shadow-md font-light">
+                En <strong class="text-white">Ozono Travel Tours</strong> convertimos tus sueños en experiencias inolvidables. Desde 2014, conectamos Barcelona con Latinoamérica y el mundo.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-5">
+                <a href="#contacto" class="bg-red-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-[0_10px_20px_rgba(220,38,38,0.4)] hover:bg-red-700 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fas fa-plane-departure"></i> Cotizar Viaje
+                </a>
+                <a href="#envios" class="bg-blue-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-[0_10px_20px_rgba(37,99,235,0.4)] hover:bg-blue-700 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fas fa-box-open"></i> Cotizar Envío
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-20">
+            <svg class="relative block w-full h-[60px] md:h-[120px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,120V46.29c47.79-22.2,103.59-32.17,158-28,70.36,5.37,136.33,33.31,206.8,37.5,73.84,4.41,147.54-16.83,218.2-35.21c69.27-18,138.3-24.88,209.4-13.08,36.15,6,69.85,17.84,104.45,29.34C989.49,95,1113,134.29,1200,77.53V120Z" opacity=".25" fill="#ffffff"></path>
+                <path d="M0,120V104.19C13,83.08,27.64,63.14,47.69,47.95c51.72-39.22,117.31-38.95,176.89-19.53,31.15,10.15,60.09,26.07,89.67,39.8,40.92,19,84.73,46,130.83,49.67,36.26,2.85,70.9-9.42,98.6-31.56,31.77-25.39,62.32-62,103.63-73,40.44-10.79,81.35,6.69,119.13,24.28s75.16,39,116.92,43.05c59.73,5.85,113.28-22.88,168.9-38.84,30.2-8.66,59-6.17,87.09,7.5,22.43,10.89,48,26.93,60.65,49.24V120Z" opacity=".5" fill="#ffffff"></path>
+                <path d="M0,120V114.37C149.93,61,314.09,48.68,475.83,77.43c43,7.64,84.23,20.12,127.61,26.46,59,8.63,112.48-12.24,165.56-35.4C827.93,42.78,886,24.76,951.2,30c86.53,7,172.46,45.71,248.8,84.81V120Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+    </section>
+<section id="beneficios" class="py-20 bg-white px-4">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+            
+            <div>
+                <h2 class="text-4xl font-bold mb-6">¿Por qué elegir Ozono Tours?</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <i class="fas fa-map-marker-alt text-red-500 mr-3 text-2xl mt-1"></i>
+                        <div>
+                            <span class="font-bold block text-lg text-blue-800">Cercanía Real:</span>
+                            <p class="text-gray-700">Visítanos en L'Hospitalet. Estamos aquí para escucharte y asesorarte en persona.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-box-open text-orange-500 mr-3 text-2xl mt-1"></i>
+                        <div>
+                            <span class="font-bold block text-lg text-blue-800">Doble Garantía:</span>
+                            <p class="text-gray-700">Expertos en crear recuerdos (viajes) y en acortar distancias (envíos seguros).</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-credit-card text-green-600 mr-3 text-2xl mt-1"></i>
+                        <div>
+                            <span class="font-bold block text-lg text-blue-800">Tu presupuesto, tus reglas:</span>
+                            <p class="text-gray-700">Financiamos tus proyectos y viajes con facilidades de pago que otros no te dan.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="space-y-6">
+                
+                <div class="bg-white p-6 rounded-lg border border-gray-100 shadow-sm relative">
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-[#6a5146] flex items-center justify-center text-white text-2xl font-semibold mr-4">M</div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">M S</h4>
+                                <p class="text-sm text-gray-500">10 opiniones · 5 fotos</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-ellipsis-v text-gray-400 absolute top-4 right-4"></i>
+                    </div>
+                    <div class="flex items-center mb-3">
+                        <div class="flex text-[#fabb05] mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-500">Hace un mes</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">He reservado muchas veces con esta agencia y mucha responsabilidad. Ofrece buenos precios competitivos. Súper recomendado.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg border border-gray-100 shadow-sm relative">
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-blue-900 flex items-center justify-center text-white text-2xl font-semibold mr-4">C</div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Chino Gamer</h4>
+                                <p class="text-sm text-gray-500">6 opiniones</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-ellipsis-v text-gray-400 absolute top-4 right-4"></i>
+                    </div>
+                    <div class="flex items-center mb-3">
+                        <div class="flex text-[#fabb05] mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-500">Hace 1 hora</span>
+                        <span class="ml-2 bg-gray-100 text-gray-600 text-xs px-2 py-0.5 rounded border border-gray-200">NUEVA</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">El señor Abel es muy atento a las consultas, estuvimos en comunicación en todo el trayecto hasta completar el servicio, recomendado!!!</p>
+                
+
+            </div>
+                <div class="text-center pt-4">
+                    <a href="https://maps.app.goo.gl/HGwtaePvGQJ1pitp9" target="_blank" class="text-blue-700 font-semibold hover:underline">Ver todas las reseñas en Google</a>
+                </div>
+        </div>
+    </div>
+</section>
+
+    <section id="destinos" class="py-20 bg-gray-50 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-red-600 font-bold uppercase text-sm tracking-widest">Turismo</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">Nuestros Destinos Principales</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Explora lo mejor de Latinoamérica y el mundo con guías expertos y la mejor asesoría.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-red-600 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">TOP VENTAS</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Perú" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Perú</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-blue-600">✨ Dato WOW:</strong> Hogar de 1 de las 7 Maravillas del Mundo.</li>
+                            <li><strong class="text-blue-600">🌄 Imperdible:</strong> Caminar por la Montaña de los 7 Colores.</li>
+                            <li><strong class="text-blue-600">🥇 Gastronomía:</strong> Coronada como la mejor del planeta.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">Descubre el misticismo del Imperio Inca y enamórate de una cultura que te atrapará desde el primer instante.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-orange-500 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">TENDENCIA</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://blogdesarrolladores.lahaus.com/hubfs/Fotos_La_haus__17___1___1_.jpg" alt="Colombia" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Colombia</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-orange-500">✨ Dato WOW:</strong> El país con mayor biodiversidad de aves.</li>
+                            <li><strong class="text-orange-500">🌅 Imperdible:</strong> Atardecer en las murallas de Cartagena.</li>
+                            <li><strong class="text-orange-500">☕ Esencia:</strong> Degustar el mejor café suave de origen.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">Un país que vibra al ritmo de la cumbia. Déjate envolver por la calidez de su gente y las playas del Caribe.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-green-600 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">AVENTURA</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://elcomercio.pe/resizer/v2/ML3W2HLD4VGKZDJAMJRM7DHNCU.jpg?auth=fea318f15cb8d9d48c78e7721a317c7b4596b390678886f2c91c70c5df35adaf&width=980&height=653&quality=75&smart=true" alt="Ecuador" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Ecuador</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-green-600">✨ Dato WOW:</strong> Pisa ambos hemisferios a la vez en la Mitad del Mundo.</li>
+                            <li><strong class="text-green-600">🐢 Imperdible:</strong> Bucear con fauna única en Galápagos.</li>
+                            <li><strong class="text-green-600">🌋 Naturaleza:</strong> Recorrer la Avenida de los Volcanes.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">Desde la espesa selva amazónica hasta picos nevados, todo a unas pocas horas de distancia.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-red-600 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">TOP VENTAS</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://cdn.sanity.io/images/atvntylo/production/c5444922a0cd9ffe8c1f8b4ccefa12867c899823-1200x720.webp?w=3840&q=65&fit=clip&auto=format" alt="México" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">México</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-blue-600">✨ Dato WOW:</strong> Chichén Itzá, maravilla del mundo maya.</li>
+                            <li><strong class="text-blue-600">🌊 Imperdible:</strong> Nadar en los cenotes sagrados.</li>
+                            <li><strong class="text-blue-600">🌮 Cultura:</strong> Gastronomía Patrimonio de la Humanidad.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">Una explosión de colores. Sumérgete en su rica historia precolombina y relájate en la Riviera Maya.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">MÁGICO</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://lovebolivia.com/wp-content/uploads/2022/08/salar-de-uyuni-under.jpg" alt="Bolivia" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Bolivia</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-purple-600">✨ Dato WOW:</strong> Uyuni, el espejo natural más grande.</li>
+                            <li><strong class="text-purple-600">🛶 Imperdible:</strong> Navegar el Titicaca, el lago más alto.</li>
+                            <li><strong class="text-purple-600">🎭 Esencia:</strong> Tradiciones indígenas vivas y coloridas.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">Un viaje a las nubes. Descubre paisajes lunares y una conexión espiritual profunda con la Pachamama.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-teal-500 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">RELAX</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://content.app-sources.com/s/73764557003199954/uploads/Images/Discover_The_7_Wonders_of_the_Dominican_Republic1-8641831.png?format=webp" alt="República Dominicana" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Rep. Dominicana</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-teal-600">✨ Dato WOW:</strong> Más de 200 playas de nivel mundial.</li>
+                            <li><strong class="text-teal-600">⛵ Imperdible:</strong> Catamarán a la paradisíaca Isla Saona.</li>
+                            <li><strong class="text-teal-600">🎶 Cultura:</strong> Bailar bachata bajo las estrellas.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">El destino definitivo para desconectar. Resorts de lujo y la sonrisa inagotable de su gente caribeña.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-orange-500 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">TENDENCIA</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1589909202802-8f4aadce1849?auto=format&fit=crop&w=800&q=80" alt="Argentina" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Argentina</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-orange-500">✨ Dato WOW:</strong> Iguazú, Maravilla Natural.</li>
+                            <li><strong class="text-orange-500">🧊 Imperdible:</strong> El inmenso Glaciar Perito Moreno.</li>
+                            <li><strong class="text-orange-500">🍷 Gastronomía:</strong> El mejor asado y vino Malbec.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">Un país de contrastes épicos. Desde el ritmo del tango en Buenos Aires hasta la inmensidad de la Patagonia.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-pink-500 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">FIESTA</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=800&q=80" alt="Brasil" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Brasil</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-pink-500">✨ Dato WOW:</strong> El Cristo Redentor en Río.</li>
+                            <li><strong class="text-pink-500">🎉 Imperdible:</strong> El Carnaval más famoso del planeta.</li>
+                            <li><strong class="text-pink-500">🌴 Naturaleza:</strong> La inmensidad del Amazonas.</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">Alegría en estado puro. Playas icónicas, caipirinhas frente al mar y un ritmo que te hará bailar.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group border border-gray-100">
+                    <div class="absolute top-4 left-4 bg-green-600 text-white text-xs font-black px-3 py-1 rounded-full z-10 tracking-wider shadow-md">ECO-TURISMO</div>
+                    <div class="overflow-hidden h-56">
+                        <img src="https://content-viajes.nationalgeographic.com.es/medio/2024/02/15/costa-rica_472f88af_240215144558_1280x854.jpg" alt="Costa Rica" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 md:p-8 flex flex-col h-[calc(100%-14rem)]">
+                        <h3 class="text-3xl font-black text-blue-900 mb-4">Costa Rica</h3>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-700 flex-grow">
+                            <li><strong class="text-green-600">✨ Dato WOW:</strong> 5% de la biodiversidad del planeta.</li>
+                            <li><strong class="text-green-600">🐒 Imperdible:</strong> Termales a los pies del volcán Arenal.</li>
+                            <li><strong class="text-green-600">🌿 Filosofía:</strong> ¡Pura Vida!</li>
+                        </ul>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-sm">El Edén terrenal. Despierta con tucanes y piérdete en bosques nubosos llenos de magia.</p>
+                        <button class="w-full bg-blue-50 text-blue-700 border border-blue-200 py-3 rounded-xl font-bold hover:bg-blue-600 hover:text-white transition-colors mt-auto">Ver itinerarios</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="envios" class="py-20 bg-white px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-blue-600 font-bold uppercase text-sm tracking-widest">Paquetería Internacional</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">Llevamos tus emociones a destino</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Envía documentos, cajas o mercancía desde Barcelona con la seguridad de que llegará a tiempo y en perfectas condiciones.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl h-[400px]">
+                    <img src="envio _internacional.jpg" alt="Envíos internacionales" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-blue-900/90 to-transparent p-8">
+                        <p class="text-white font-bold text-xl"><i class="fas fa-shield-check text-green-400 mr-2"></i> Entregas 100% garantizadas.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-globe-americas text-2xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Cobertura Global</h3>
+                            <p class="text-gray-600">Especialistas en envíos a Perú, Colombia, Ecuador y toda Latinoamérica. También cubrimos destinos en Europa y el mundo.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-balance-scale-right text-2xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Precios por Kilo Competitivos</h3>
+                            <p class="text-gray-600">Tarifas claras sin sorpresas. Cotizamos el envío según el peso y las dimensiones de tu caja, buscando la opción más económica.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-file-signature text-2xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Gestión Aduanera</h3>
+                            <p class="text-gray-600">Olvídate del papeleo. Te asesoramos sobre qué puedes enviar y gestionamos los trámites para que pase la aduana sin problemas.</p>
+                        </div>
+                    </div>
+                    <div class="pt-4">
+                        <a href="https://wa.me/34662013824?text=Hola,%20vengo%20de%20su%20página%20web%20y%20quiero%20cotizar%20un%20envío%20de%20paquetería%20✈️" target="_blank" class="inline-flex items-center gap-2 bg-gray-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-600 transition-colors shadow-lg">
+                            <i class="fab fa-whatsapp text-xl"></i> Consultar tarifa por peso
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tours" class="py-20 bg-blue-50 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12">Opciones de Viaje</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+                    <h3 class="text-2xl font-bold text-blue-700 mb-2">Tour Mágico Completo</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                        <li><strong>Día 1-2:</strong> Vuelo ida y llegada al hotel 4 estrellas.</li>
+                        <li><strong>Día 3-4:</strong> Excursión guiada por sitios históricos.</li>
+                        <li><strong>Día 5-6:</strong> Tour gastronómico y tiempo libre.</li>
+                        <li><strong>Día 7:</strong> Traslado al aeropuerto y regreso.</li>
+                    </ul>
+                    <button class="w-full bg-blue-100 text-blue-700 py-3 rounded-lg font-bold hover:bg-blue-200 transition">Consultar precio</button>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold text-blue-700 mb-2">Solo Vuelos + Llegada</h3>
+                        <p class="text-gray-700 mb-6">Ideal para quienes ya tienen alojamiento o visitan familiares. Te conseguimos los mejores precios en pasajes de ida y vuelta, con asistencia personal al llegar al aeropuerto de destino.</p>
+                    </div>
+                    <button class="w-full bg-blue-100 text-blue-700 py-3 rounded-lg font-bold hover:bg-blue-200 transition">Cotizar vuelo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="py-20 bg-white px-4 relative">
+        <div class="max-w-7xl mx-auto">
+            <div id="flip-card" class="group h-[880px] sm:h-[750px] md:h-[550px] lg:h-[450px] w-full [perspective:1000px]">
+                <div id="flipper" class="relative h-full w-full rounded-2xl shadow-xl transition-all duration-700 [transform-style:preserve-3d]">
+                    
+                    <div class="absolute inset-0 h-full w-full rounded-2xl bg-gray-50 p-6 md:p-12 text-center flex flex-col justify-center items-center [backface-visibility:hidden]">
+                        <div class="max-w-3xl mx-auto">
+                            <span class="text-red-600 font-bold uppercase text-xs md:text-sm tracking-widest">Conócenos</span>
+                            <h2 class="text-3xl md:text-5xl font-extrabold text-blue-900 mt-2 mb-6">Nuestra historia en un vistazo</h2>
+                            <p class="text-base md:text-lg text-gray-600 leading-relaxed mb-10">
+                                Nacimos en 2014 en Barcelona con una misión: acercar distancias. No somos un algoritmo automático; somos personas reales en nuestra oficina física, asegurando cada viaje y envío internacional. Todas nuestras reservas están protegidas bajo la normativa de turismo de España.
+                            </p>
+                            <button id="btn-info" class="bg-red-600 text-white px-6 md:px-8 py-3 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-red-700 transition shadow-lg">
+                                <i class="fas fa-search-plus mr-2"></i> Sigue Leyendo
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="absolute inset-0 h-full w-full rounded-2xl bg-blue-900 p-6 md:p-8 text-white overflow-y-auto [transform:rotateY(180deg)] [backface-visibility:hidden]">
+                        <div class="text-center mb-6 relative">
+                            <h2 class="text-2xl md:text-3xl font-bold pr-8">Conócenos a Fondo</h2>
+                            <p class="text-blue-200 mt-1 text-sm md:text-base">Nuestra Misión, Visión y Compromiso</p>
+                            <button id="btn-cerrar" class="absolute top-0 right-0 text-white text-2xl md:text-3xl hover:text-red-400 focus:outline-none transition">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+                            <div class="bg-white/10 p-5 rounded-2xl">
+                                <i class="fas fa-bullseye text-3xl md:text-4xl text-green-400 mb-3"></i>
+                                <h3 class="text-lg font-bold mb-2">Nuestra Misión</h3>
+                                <p class="text-sm text-gray-300">Facilitar tus viajes y envíos internacionales con total transparencia. Nos encargamos de la burocracia para que tu única preocupación sea disfrutar y conectar con los tuyos.</p>
+                            </div>
+                            <div class="bg-white/10 p-5 rounded-2xl">
+                                <i class="fas fa-eye text-3xl md:text-4xl text-blue-400 mb-3"></i>
+                                <h3 class="text-lg font-bold mb-2">Nuestra Visión</h3>
+                                <p class="text-sm text-gray-300">Ser la agencia de referencia para la comunidad en España, destacando siempre por ofrecer un trato humano, físico y altamente personalizado, expandiendo nuestras rutas.</p>
+                            </div>
+                            <div class="bg-white/10 p-5 rounded-2xl">
+                                <i class="fas fa-shield-alt text-3xl md:text-4xl text-yellow-400 mb-3"></i>
+                                <h3 class="text-lg font-bold mb-2">Compromiso y Seguridad</h3>
+                                <p class="text-sm text-gray-300">Operamos bajo la estricta normativa española. Te damos facilidades: aceptamos efectivo, Bizum, transferencias y tarjetas de crédito en nuestra oficina en Barcelona.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 bg-gray-50 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-6">Visítanos</h2>
+<p class="mb-4">
+    <a href="https://www.google.com/maps/search/?api=1&query=C+Mas+67+08904+L'Hospitalet+de+Llobregat+Barcelona+España" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="hover:text-blue-700 transition-colors flex items-center">
+        <i class="fas fa-map-marker-alt text-blue-600 mr-2 text-xl w-6 text-center"></i>
+        <span>C Mas, 67, 08904 L'Hospitalet de Llobregat, Barcelona, España</span>
+    </a>
+</p>            <p class="mb-4">
+    <a href="https://wa.me/34662013824?text=Hola,%20vengo%20de%20la%20web%20y%20me%20gustaría%20más%20información." 
+   target="_blank" 
+   class="flex items-center hover:text-green-600 transition-colors">
+    <i class="fab fa-whatsapp text-green-500 mr-2 text-xl w-6 text-center"></i> 
+    <span>+34 662 013 824</span>
+</a>
+</p>
+
+<p class="mb-8">
+    <a href="mailto:abel.ozono@gmail.com" class="flex items-center hover:text-blue-700 transition-colors">
+        <i class="fas fa-envelope text-blue-600 mr-2 text-xl w-6 text-center"></i> 
+        <span>abel.ozono@gmail.com</span>
+    </a>
+</p>
+                <a href="https://wa.me/34662013824?text=Hola,%20vengo%20de%20su%20página%20web%20y%20quiero%20cotizar%20un%20viaje%20✈️" target="_blank" class="block text-center bg-green-500 text-white py-3 rounded-lg font-bold hover:bg-green-600 transition">Escríbenos por WhatsApp</a>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-lg h-80 md:h-auto">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3551.609046424732!2d2.117767876439139!3d41.37165809697022!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a499fabd39aad3%3A0x5ad7433989ef9ea8!2sViajes%20Ozono%20Travel%20Tours!5e1!3m2!1ses-419!2sus!4v1774546450077!5m2!1ses-419!2sus" width="600" height="450" class="mapa-iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>            
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-300 py-16 border-t-[6px] border-blue-600">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            
+            <div>
+                <h3 class="font-black text-3xl text-white mb-4 tracking-tighter">OZONO TOURS</h3>
+                <p class="text-sm text-gray-400 leading-relaxed mb-6">Tu puente seguro hacia el mundo y el hogar. Especialistas en viajes organizados y envíos internacionales desde Barcelona al mundo desde 2014.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-black hover:text-white transition-colors"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest border-b border-gray-700 pb-2 inline-block">Explora</h4>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="#inicio" class="hover:text-blue-400 transition flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Inicio</a></li>
+                    <li><a href="#destinos" class="hover:text-blue-400 transition flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Destinos Turísticos</a></li>
+                    <li><a href="#envios" class="hover:text-blue-400 transition flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Paquetería Internacional</a></li>
+                    <li><a href="#tours" class="hover:text-blue-400 transition flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Paquetes y Vuelos</a></li>
+                    <li><a href="#nosotros" class="hover:text-blue-400 transition flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Quiénes Somos</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest border-b border-gray-700 pb-2 inline-block">Legal e Información</h4>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-blue-400 transition">Aviso de Privacidad</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Condiciones y Términos de uso</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contrato y Condiciones generales</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Política de Cookies</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Requisitos de entrada (Visados)</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Seguros de Viaje</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest border-b border-gray-700 pb-2 inline-block">Contacto</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-map-marker-alt mt-1 text-blue-500 text-lg"></i>
+                        <span>C Mas, 67, 08904 L'Hospitalet de Llobregat, Barcelona.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-phone text-blue-500 text-lg"></i>
+                        <span>+34 662 013 824</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-envelope text-blue-500 text-lg"></i>
+                        <span>abel.ozono@gmail.com</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-800 text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+            <p>© 2026 Viajes Ozono Tours. Todos los derechos reservados.</p>
+            <p>Desarrollado con <i class="fas fa-heart text-red-500 mx-1"></i> por <span class="text-white font-bold">Gleider Castro</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

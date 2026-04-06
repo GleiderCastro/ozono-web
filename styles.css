@@ -1,0 +1,17 @@
+/* Estilos para el botón flotante vertical de "Cotizar Ahora" */
+.cotizar-flotante {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Patrón de puntos del fondo oscuro en la sección de inicio */
+.bg-pattern {
+    background-image: radial-gradient(#ffffff 0.5px, transparent 0.5px);
+    background-size: 10px 10px;
+}
+
+/* Para quitar el borde por defecto del mapa de Google */
+.mapa-iframe {
+    border: 0;
+}
